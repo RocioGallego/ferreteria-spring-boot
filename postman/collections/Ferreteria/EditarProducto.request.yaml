@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://localhost:8080/api/productos/2
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"nombre\": \"Llave Francesa 10 pulgadas\",\r
+
+    \    \"marca\": \"Bahco\",\r
+
+    \    \"categoria\": \"Llaves\",\r
+
+    \    \"precio\": 54.89,\r
+
+    \    \"stock\": 50,\r
+
+    \    \"descripcion\": \"Llave ajustable de acero cromado.\"\r
+
+    }"
+order: 4124927394311905

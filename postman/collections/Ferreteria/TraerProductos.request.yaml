@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8080/api/productos/
+method: GET
+order: 2784037728891475
