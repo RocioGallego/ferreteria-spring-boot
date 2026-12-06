@@ -125,10 +125,10 @@ En la carpeta [`postman/`](./postman) están las peticiones que usé para probar
 ## 🖼️ Capturas
 
 LISTADO DE PRODUCTOS.
- ![Listado de productos](Ferreteria/lista.png)
+ ![Listado de productos](lista.png)
 
  FORMULARIO PARA INTRODUCIR UN NUEVO PRODUCTO.
- ![Formulario](Ferreteria/formulario.png)
+ ![Formulario](formulario.png)
 
 ## 📚 Qué he aprendido
 
